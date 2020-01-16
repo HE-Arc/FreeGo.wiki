@@ -38,7 +38,7 @@ L'application doit être simple d'utilisation et utilisable sur mobile.
 * Signalement de contenu non-conforme aux règles d'hygiène
 * Progressive Web App
 
-## Eclaircissements nécessaires
+## Éclaircissements nécessaires
 * Est-ce que le retrait de contenu d'un freego est fait par son propriétaire ? Ou est-ce par le consommateur ?
 * Même question pour l'ajout de contenu.
 * Qui remplit les feuilles d'inventaires ? Le consommateur, le propriétaire ou un membre du comité ?
