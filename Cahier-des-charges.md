@@ -44,4 +44,4 @@ L'application doit être simple d'utilisation et utilisable sur mobile.
 * Qui remplit les feuilles d'inventaires ? Le consommateur, le propriétaire ou un membre du comité ?
 * Est-ce à la confiance, quelqu'un vérifie ou autre ?
 * Est-ce que les notifications concernent un freego particulier ou un type de nourriture ?
-* Est-ce que attendez une synchronisation entre votre site internet actuel et notre application ?
+* Est-ce que vous attendez une synchronisation entre votre site internet actuel et notre application ?
