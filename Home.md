@@ -1,4 +1,12 @@
 # Free Go
+## Général
+
+* [Lancement d'une application Django](Lancement-d'une-application-Django)
+
+## Développement Web
 
 * [Cahier des charges](cahier-des-charges)
+
+## Travail de Bachelor
+
 * [Journal de travail (Bachelor)](journal-de-travail)
