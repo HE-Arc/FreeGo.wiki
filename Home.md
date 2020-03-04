@@ -2,6 +2,7 @@
 ## Général
 
 * [Lancement d'une application Django](Lancement-d'une-application-Django)
+* [Maquette](Maquette)
 
 ## Développement Web
 
