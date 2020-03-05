@@ -1,8 +1,3 @@
----
-title: Rapport continue
-tags: HE-Arc, Bachelor
----
-
 # Rapport continu
 ## Discussion initial
 Lors de la première réunion du projet nous avons parlé des avancés de notre vision du projets qui concordait. Il m'a néanmoins suggérés quelques sujets à approfondir.
