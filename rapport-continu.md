@@ -6,19 +6,19 @@ Deux demandes m'ont été faites pour la suite du projet:
 * Faire se rapport, qui est un rapport continue tout au long du projet avec mes réflection sur le projet
 * Rendre d'ici 2-3 semaines une première ébauche de rapport avec toutes les décisions prises.
 
-**Gestion des droits utilisateurs**
+**Gestion des droits utilisateurs**  
 <font color="red">TODO</font>
 
-**Progressive Web App**
+**Progressive Web App**  
 Nous avons parlé d'une alternative aux PWA qui est électrons. Certain site comme slack ont un site web, qui est lié à l'application desktop, qui est lié à l'application mobile. Après quelque recherche nous avons trouvé que celui-ci utilise Electron. Electron est un framework qui permet de créer des applications desktop mutliplateforme avec du javascript, du css et du html. Cependant l'application ne marche pas sur mobile ce qui était la requête principale des mandentes.
 
-**Notifications**
+**Notifications**  
 Il existe Web Push Notifications, qui permet de aux utilisateurs d'activer les mis-à-jours en temps opportun des sites qu'ils aiment et vous permettent de les réengager efficacement avec un contenu personnalisé et pertinent.
 
-**Code barre**
+**Code barre**  
 <font color="red">TODO</font>
 
-**GeoLocalisation et cartes**
+**GeoLocalisation et cartes**  
 Il existe [OpenLayers](https://openlayers.org/) qui permet de créer des cartes avec différents style. Il permet directement aussi d'utiliser la géolocalisation du téléphone pour centrer la carte sur nous. Pour différents style de cartes, il existe [MapTiler](https://maptiler.fr/cloud/), mais attention celui est payant à partir de 100'000 requêtes par mois. 
 
 Tarifs:
