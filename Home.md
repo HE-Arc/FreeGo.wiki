@@ -12,3 +12,4 @@
 
 * [Journal de travail (Bachelor)](journal-de-travail)
 * [Rapport continu](rapport-continu)
+* [Planification](planification_v1.pdf)
