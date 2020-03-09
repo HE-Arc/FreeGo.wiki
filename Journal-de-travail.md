@@ -30,3 +30,7 @@ Rencontre avec M. Pasin et discussion sur le projet.
 * Avancer planifications
 * Faire journal de travail
 * Remplir journal continu
+
+# 05.03.2020
+* Séance avec M. Pasin
+

@@ -75,22 +75,22 @@ Sur [Infomaniak](https://www.infomaniak.com/) le nom de domaine www.freego.ch es
 Première version des interfaces graphiques. Elles ont été pensées comme pour des applications mobiles avec la possibilité de naviguer dans le site avec des boutons en bas de page.
 
 Page principale du site, c'est un compte rendu du reste du site:  
-![](https://i.imgur.com/D7GMUkF.png)
+![](Images/freego_index.png)
 
 La liste de tous les FreeGo disponibles. On peut grâce à la barre de recherche, trouver un FreeGo spécifique:  
-![](https://i.imgur.com/sCN6oKt.png)
+![](Images/freego_list.png)
 
 Cartes où l'on peut trouver les FreeGo à proximité:   
-![](https://i.imgur.com/hRIgHU5.png)
+![](Images/freego_map.png)
 
 Chaque FreeGo peut être ajouté aux favoris, on peut trouver la liste des favoris sous cet onglet:  
-![](https://i.imgur.com/gtynbHE.png)
+![](Images/freego_favorite.png)
 
 Toutes les informations liées aux comptes, aux dons et au contacte, etc.sont disponible dans cet onglet:  
-![](https://i.imgur.com/lu7bacc.png)
+![](Images/freego_other.png)
 
 Lorsqu'on clique sur un FreeGo, on peut voir tous les aliments qui sont disponibles et si on le souhaite réserver des éléments:  
-![](https://i.imgur.com/pYtnVd1.png)
+![](Images/freego_foods.png)
 
 ## Séance 05.03.2020
 
