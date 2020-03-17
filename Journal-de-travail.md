@@ -34,3 +34,8 @@ Rencontre avec M. Pasin et discussion sur le projet.
 # 05.03.2020
 * Séance avec M. Pasin
 
+# 10.03.2020
+* Écrire le cahier des charges
+* Remplire journal continu
+* Recherche Angular
+

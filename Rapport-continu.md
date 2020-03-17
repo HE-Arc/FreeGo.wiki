@@ -23,18 +23,32 @@ Il existe Web Push Notifications, qui permet de aux utilisateurs d'activer les m
 
 ### Code-barres
 
-<font color="red">TODO</font>
+Je n'ai rien trouvé qui permettent de le faire.
 
 ### Géolocalisation et cartes
+#### OpenLayers
 
 Il existe [OpenLayers](https://openlayers.org/) qui permet de créer des cartes avec différent style. Il permet directement aussi d'utiliser la géolocalisation du téléphone pour centrer la carte sur nous. Pour différent style de cartes, il existe [MapTiler](https://maptiler.fr/cloud/), mais attention celui est payant à partir de 100'000 requêtes par mois.
 
 Tarifs:
 
 |              | Free            | Flex            | Unlimited         |
-|:------------ |:--------------- |:--------------- |:----------------- |
+| :----------- | :-------------- | :-------------- | :---------------- |
 | Requête      | jusqu'à 100'000 | jusqu'à 500'000 | jusqu'à 5'000'000 |
 | Prix mensuel | Gratuit         | 18 EUR          | 225 EUR           |
+
+#### Google
+Une autre solutions est d'utiliser l'API de google [Google Maps Platform](https://cloud.google.com/maps-platform?hl=fr). Son principal désavantage est qu'elle est payante.
+
+#### Mapbox
+Permet de créer des map de très bonne qualité avec de l'intelligence artificiel intégré et la possibilité de naviguer dans la map avec de la réalité augmenté.
+
+Tarifs:
+
+|                          | <50'000        | <100'000        | <200'000        | <1'000'000        |
+| :----------------------- | :------------- | :-------------- | :-------------- | :---------------- |
+| Requête                  | jusqu'à 50'000 | jusqu'à 100'000 | jusqu'à 200'000 | jusqu'à 1'000'000 |
+| Coûts pour 1000 requêtes | Gratuit        | $5              | $4              | $3                |
 
 ### Hébergements
 
