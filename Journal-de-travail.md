@@ -39,3 +39,12 @@ Rencontre avec M. Pasin et discussion sur le projet.
 * Remplire journal continu
 * Recherche Angular
 
+# 16.03.2020 - 22.03.2020
+* Avancer sur la partie web du projet
+
+# 25.03.2020
+* Faire le use case
+* Faire le diagramme de classe
+
+# 28.03.2020
+* Faire des interfaces graphique plus esthétiques
