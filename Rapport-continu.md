@@ -1,5 +1,30 @@
 # Rapport continu
 
+- [Rapport continu](#rapport-continu)
+  - [Discussion initial](#discussion-initial)
+    - [Gestion des droits utilisateurs](#gestion-des-droits-utilisateurs)
+    - [Progressive Web App](#progressive-web-app)
+    - [Notifications](#notifications)
+    - [Code-barres](#code-barres)
+    - [Géolocalisation et cartes](#g%c3%a9olocalisation-et-cartes)
+      - [OpenLayers](#openlayers)
+      - [Google](#google)
+      - [Mapbox](#mapbox)
+    - [Hébergements](#h%c3%a9bergements)
+  - [Fonctionnalités](#fonctionnalit%c3%a9s)
+    - [Consommateur](#consommateur)
+    - [Producteur](#producteur)
+    - [Admin](#admin)
+  - [Interface graphique V1](#interface-graphique-v1)
+  - [Séance 05.03.2020](#s%c3%a9ance-05032020)
+  - [Diagramme UML](#diagramme-uml)
+    - [Diagramme d'activité](#diagramme-dactivit%c3%a9)
+    - [Diagramme d'activité](#diagramme-dactivit%c3%a9-1)
+    - [Diagramme de classe](#diagramme-de-classe)
+    - [Diagramme de classe 2](#diagramme-de-classe-2)
+    - [Diagramme de séquence](#diagramme-de-s%c3%a9quence)
+    - [Use case](#use-case)
+
 ## Discussion initial
 
 Lors de la première réunion du projet, nous avons parlé des avances de notre vision du projet qui concordait. Il m'a néanmoins suggéré quelques sujets à approfondir.
@@ -92,25 +117,44 @@ Sur [Infomaniak](https://www.infomaniak.com/) le nom de domaine www.freego.ch es
 Première version des interfaces graphiques. Elles ont été pensées comme pour des applications mobiles avec la possibilité de naviguer dans le site avec des boutons en bas de page.
 
 Page principale du site, c'est un compte rendu du reste du site:  
-![](Images/freego_index.png)
+![](Images/Maquettes/Old/freego_index.png)
 
 La liste de tous les FreeGo disponibles. On peut grâce à la barre de recherche, trouver un FreeGo spécifique:  
-![](Images/freego_list.png)
+![](Images/Maquettes/Old/freego_list.png)
 
 Cartes où l'on peut trouver les FreeGo à proximité:   
-![](Images/freego_map.png)
+![](Images/Maquettes/Old/freego_map.png)
 
 Chaque FreeGo peut être ajouté aux favoris, on peut trouver la liste des favoris sous cet onglet:  
-![](Images/freego_favorite.png)
+![](Images/Maquettes/Old/freego_favorite.png)
 
 Toutes les informations liées aux comptes, aux dons et au contacte, etc.sont disponible dans cet onglet:  
-![](Images/freego_other.png)
+![](Images/Maquettes/Old/freego_other.png)
 
 Lorsqu'on clique sur un FreeGo, on peut voir tous les aliments qui sont disponibles et si on le souhaite réserver des éléments:  
-![](Images/freego_foods.png)
+![](Images/Maquettes/Old/freego_foods.png)
 
 ## Séance 05.03.2020
 
 * Référencer toutes les solutions, meme celle non garder.
 * Appeler toutes les deux semaines au début.
+
+## Diagramme UML
+### Diagramme d'activité
+![](Images/UML/FreeGo&#32;Activity&#32;Diagram.jpg)
+
+### Diagramme d'activité
+![](Images/UML/FreeGo&#32;Activity&#32;Diagram2.jpg)
+
+### Diagramme de classe
+![](Images/UML/FreeGo&#32;Class&#32;Diagram.jpg)
+
+### Diagramme de classe 2
+![](Images/UML/myapp_models.png)
+
+### Diagramme de séquence
+![](Images/UML/FreeGo&#32;Sequence&#32;Diagram.jpg)
+
+### Use case
+![](Images/UML/FreeGo&#32;Use&#32;Case&#32;Diagram.jpg)
 
