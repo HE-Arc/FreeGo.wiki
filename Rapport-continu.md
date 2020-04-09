@@ -11,7 +11,10 @@ Deux demandes m'ont été faites pour la suite du projet:
 
 ### Gestion des droits utilisateurs
 
-<font color="red">TODO</font>
+Django contient un système d'authentification des utilistateurs. Il permet de gérer les comptes utilisateurs, les groupes, les permissions et les sessions. Ils est aussi possible d'hériter de ses objets et ainsi de l'adapter à nos besoins.
+
+liens : https://docs.djangoproject.com/en/3.0/topics/auth/
+
 
 ### Progressive Web App
 
