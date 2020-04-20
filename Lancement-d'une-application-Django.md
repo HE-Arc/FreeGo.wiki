@@ -11,4 +11,5 @@
 # Sur le serveur
 
 remplacer la commande du point 5) par : manage.py migrate --settings=freego.settings.production_settings
+
 remplacer la commande du point 6) par : manage.py runserver --settings=freego.settings.production_settings
