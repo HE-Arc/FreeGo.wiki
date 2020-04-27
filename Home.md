@@ -8,6 +8,7 @@
 ## Développement Web
 
 * [Cahier des charges](cahier-des-charges)
+* [Nouveauté depuis la présentation](Nouveaute)
 
 ## Travail de Bachelor
 
