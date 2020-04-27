@@ -24,6 +24,7 @@
     - [Diagramme de classe 2](#diagramme-de-classe-2)
     - [Diagramme de séquence](#diagramme-de-s%c3%a9quence)
     - [Use case](#use-case)
+  - [Discussion du 10.04.2020](#discussion-du-10042020)
 
 ## Discussion initial
 
@@ -158,3 +159,7 @@ Lorsqu'on clique sur un FreeGo, on peut voir tous les aliments qui sont disponib
 ### Use case
 ![](Images/UML/FreeGo&#32;Use&#32;Case&#32;Diagram.jpg)
 
+## Discussion du 10.04.2020
+Ce qui à été fait leurs plaît, une petite modifications à été demandé, c'est de pouvoir mettre des photos de la nourriture à la place des icones.
+
+Ils ont aussi sugéré qu'on puisse créer des "menu", ainsi une classe menu qui peut contenur plusieurs élements de food serait pas mal.
