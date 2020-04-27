@@ -6,3 +6,10 @@
 4. Aller dans le dossier de l'application que vous voulez lancer.
 5. python manage.py migrate
 6. python manage.py runserver
+
+
+# Sur le serveur
+
+remplacer la commande du point 5) par : manage.py migrate --settings=freego.settings.production_settings
+
+remplacer la commande du point 6) par : manage.py runserver --settings=freego.settings.production_settings
