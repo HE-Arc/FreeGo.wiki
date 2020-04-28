@@ -10,7 +10,7 @@
 
 * [Cahier des charges](cahier-des-charges)
 * [Nouveauté depuis la présentation](Nouveaute)
-* [Présentation](presentation)
+* [Présentation](Présentation)
 
 ## Travail de Bachelor
 
