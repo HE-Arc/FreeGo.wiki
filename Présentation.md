@@ -1,0 +1,2 @@
+# Présentation
+La présentation se trouve ici : [https://docs.google.com/presentation/d/1GpiEWuP5J3RRx_p2yIJe4ZvtC6wHJlbYYdzHF05Wv_Q/edit?usp=sharing](https://docs.google.com/presentation/d/1GpiEWuP5J3RRx_p2yIJe4ZvtC6wHJlbYYdzHF05Wv_Q/edit?usp=sharing)
