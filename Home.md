@@ -9,7 +9,7 @@
 
 * [Cahier des charges](cahier-des-charges)
 * [Nouveauté depuis la présentation](Nouveaute)
-* [Mode d'emploi](Mode-d-emploi)
+* [Mode d'emploi](Mode-d'emploi)
 
 ## Travail de Bachelor
 
