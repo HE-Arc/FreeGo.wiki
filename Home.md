@@ -4,11 +4,13 @@
 * [Lancement d'une application Django](Lancement-d'une-application-Django)
 * [Maquette](Maquette)
 * [MySql](MySql)
+* [Mode d'emploi](Mode-d'emploi)
 
 ## Développement Web
 
 * [Cahier des charges](cahier-des-charges)
 * [Nouveauté depuis la présentation](Nouveaute)
+* [Présentation](Présentation)
 
 ## Travail de Bachelor
 
