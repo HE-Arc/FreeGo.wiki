@@ -1,4 +1,11 @@
 # Journal de travail
+# 06.05.2020-08.05.2020
+* Add CI/CD with travis and SonarCloud
+* Organisation of the next 10 weeks with SCRUM methodology and [Jira](https://gaelchriste.atlassian.net/secure/BrowseProjects.jspa)
+
+# 05.05.2020
+* Create first version of PWA with [django-pwa](https://pypi.org/project/django-pwa/)
+
 # 09.04.2020
 * Finir les diagrammes UML
 * Faire la recherche
