@@ -1,8 +1,4 @@
 # Cahier des charges cours Travail de Bachelor
-
-## Sommaire
-[ToC]
-
 ## Situation initial
 FreeGo est une association neuchâteloise à but non lucratif qui à comme objectifs d'aider les personnes en situations de précarité, ainsi que de diminuer le gaspillage alimentaire.
 
