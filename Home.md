@@ -5,17 +5,15 @@
 * [Maquette](Maquette)
 * [MySql](MySql)
 * [Mode d'emploi](Mode-d'emploi)
-* [Déploiement](Deploiement.md)
 
 ## Développement Web
 
-* [Cahier des charges](cahier-des-charges)
+* [Cahier des charges](FreeGo-CdC-DevWeb)
 * [Nouveauté depuis la présentation](Nouveaute)
 * [Présentation](Présentation)
 
 ## Travail de Bachelor
 
-* [Cahier des charges](FreeGo)
+* [Cahier des charges](FreeGo-CdC-Bachelor)
 * [Journal de travail (Bachelor)](journal-de-travail)
 * [Rapport continu](rapport-continu)
-* [Planification](planification_v1.pdf)
