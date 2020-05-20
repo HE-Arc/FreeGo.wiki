@@ -1,6 +1,8 @@
 # Journal de travail
 ## 19.05.2020
 * Correction des erreurs dans travis
+* Commencer PWA
+* Commencer traduction du site
 
 ## 18.05.2020
 * Modifications en fonction des retours de M. Ducommun
