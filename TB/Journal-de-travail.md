@@ -1,4 +1,11 @@
 # Journal de travail
+## 23.05.2020
+* Setup VSCode pour pouvoir lancer les tests et lancer l'application depuis là.
+
+## 20.05.2020
+* Finir traduction du site
+* PWA : affichage de la page offline.html si on est offline 
+
 ## 19.05.2020
 * Correction des erreurs dans travis
 * Commencer PWA
