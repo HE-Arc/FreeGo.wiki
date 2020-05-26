@@ -1,6 +1,12 @@
 # Journal de travail
+## 25.05.2020 - 26.05.2020
+* Continuer la PWA
+
 ## 23.05.2020
 * Setup VSCode pour pouvoir lancer les tests et lancer l'application depuis là.
+
+## 21.05.2020 - 22.05.2020
+* Congé : ascension
 
 ## 20.05.2020
 * Finir traduction du site
