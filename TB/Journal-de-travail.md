@@ -1,5 +1,10 @@
 # Journal de travail
-## 25.05.2020 - 27.05.2020
+## 29.05.2020
+* Finir première version de la PWA
+* Préparer le code pour le déploiement
+* Ajout de tests
+
+## 25.05.2020 - 28.05.2020
 * Continuer la PWA
 
 ## 23.05.2020
