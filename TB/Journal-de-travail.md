@@ -1,4 +1,8 @@
 # Journal de travail
+## 30.05.2020
+* Correction de certaine erreurs
+* Commencer la gestion des droits utilisateurs
+
 ## 29.05.2020
 * Finir première version de la PWA
 * Préparer le code pour le déploiement
