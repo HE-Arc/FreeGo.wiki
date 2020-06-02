@@ -10,6 +10,9 @@ Suivi des slides indiqués ci-dessus.
 * `cap production deploy BRANCH=branch` avec branch, la branche voulue
 
 ## Serveur
+### Connexion au serveur
+* `ssh poweruser@freego.srvz-webapp.he-arc.ch -p1430`
+
 ### Mise en place
 * Suivi des slides ci-dessus
 * Changements dans la config uwsgi :
@@ -33,5 +36,5 @@ Suivi des slides indiqués ci-dessus.
 * Lancer l'environnement virtuel : `source /var/www/freego/shared/env/bin/activate`
 * Lancer les migrations :
     * `cd /var/www/freego/current`
-    * `python 3.6 manage.py makemigrations`
-    * `python 3.6 manage.py migrate`
+    * `python3.6 manage.py makemigrations`
+    * `python3.6 manage.py migrate`
