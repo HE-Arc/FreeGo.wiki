@@ -1,4 +1,26 @@
 # Journal de travail
+## 09.06.2020
+* Ajout de la photo pour la nourriture
+
+## 06.06.2020 - 08.06.2020
+* Recherche pour faire la map et les notifications
+* Après réflexion, décision d'attendre le retour de M. Ducommun pour discuter avec lui de l'importance ou non d'utiliser Vue.js
+
+## 05.06.2020
+* Ajout de la validation par le gestionnaire du store de la réservation de la nourriture
+
+## 04.06.2020
+* Nettoyage du code et des templates et suppression du code et des fichiers base.html inutiles
+
+## 03.06.2020
+* Correction des erreurs vues après le déploiement
+  * Mettre à jour indexed DB après l'ajout d'un Free Go
+  * Correction de l'affichage de la liste des Free Go
+
+## 01.06.2020 - 02.06.2020
+* Finir les droit utilisateurs
+* Corriger certaines erreurs et ajouts de tests
+
 ## 30.05.2020
 * Correction de certaine erreurs
 * Commencer la gestion des droits utilisateurs
