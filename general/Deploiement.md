@@ -39,5 +39,5 @@ Suivi des slides indiqués ci-dessus.
     * `python3.6 manage.py makemigrations`
     * `python3.6 manage.py migrate`
 ### Accéder à mysql
-* Se connecter : mysql --host $MYSQL_HOST --user $GROUPNAME --password
-* Entrer le mot de passe, on peut l'afficher avec echo $PASSWORD
+* Se connecter : `mysql --host $MYSQL_HOST --user $GROUPNAME --password`
+* Entrer le mot de passe, on peut l'afficher avec `echo $PASSWORD`
