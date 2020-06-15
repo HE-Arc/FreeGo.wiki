@@ -250,7 +250,7 @@ Cycle de vie du Service worker :
 ### Indexed DB
 Indexed DB permet de gérer des bases de données en caches.
 
-## Gestion des abonnements au freego
+## Gestion des abonnements aux freegos
 J'ai créée une tables qui lie un utilisateurs à un freego, ainsi si on veux connaitre nos abonnements on à juste à filtrer la table selon notre utilisateur.
 
 ## Vue.js
