@@ -6,25 +6,36 @@
     - [Progressive Web App](#progressive-web-app)
     - [Notifications](#notifications)
     - [Code-barres](#code-barres)
-    - [Géolocalisation et cartes](#g%c3%a9olocalisation-et-cartes)
+    - [Géolocalisation et cartes](#géolocalisation-et-cartes)
       - [OpenLayers](#openlayers)
       - [Google](#google)
       - [Mapbox](#mapbox)
-    - [Hébergements](#h%c3%a9bergements)
-  - [Fonctionnalités](#fonctionnalit%c3%a9s)
+    - [Hébergements](#hébergements)
+  - [Fonctionnalités](#fonctionnalités)
     - [Consommateur](#consommateur)
     - [Producteur](#producteur)
     - [Admin](#admin)
   - [Interface graphique V1](#interface-graphique-v1)
-  - [Séance 05.03.2020](#s%c3%a9ance-05032020)
+  - [Séance 05.03.2020](#séance-05032020)
   - [Diagramme UML](#diagramme-uml)
-    - [Diagramme d'activité](#diagramme-dactivit%c3%a9)
-    - [Diagramme d'activité](#diagramme-dactivit%c3%a9-1)
+    - [Diagramme d'activité](#diagramme-dactivité)
+    - [Diagramme d'activité](#diagramme-dactivité-1)
     - [Diagramme de classe](#diagramme-de-classe)
     - [Diagramme de classe 2](#diagramme-de-classe-2)
-    - [Diagramme de séquence](#diagramme-de-s%c3%a9quence)
+    - [Diagramme de séquence](#diagramme-de-séquence)
     - [Use case](#use-case)
   - [Discussion du 10.04.2020](#discussion-du-10042020)
+  - [Traduction](#traduction)
+  - [Progressive Web App (PWA)](#progressive-web-app-pwa)
+    - [Introduction](#introduction)
+    - [Ajout de l’app pwa](#ajout-de-lapp-pwa)
+    - [Web App Manifest](#web-app-manifest)
+    - [Ajout du service worker à l’app](#ajout-du-service-worker-à-lapp)
+    - [Indexed DB](#indexed-db)
+  - [Gestion des abonnements au freego](#gestion-des-abonnements-au-freego)
+  - [Vue.js](#vuejs)
+    - [À la suite de la discussion avec M. Ducommun](#à-la-suite-de-la-discussion-avec-m-ducommun)
+    - [Notifications](#notifications-1)
 
 ## Discussion initial
 
@@ -163,3 +174,95 @@ Lorsqu'on clique sur un FreeGo, on peut voir tous les aliments qui sont disponib
 Ce qui à été fait leurs plaît, une petite modifications à été demandé, c'est de pouvoir mettre des photos de la nourriture à la place des icones.
 
 Ils ont aussi sugéré qu'on puisse créer des "menu", ainsi une classe menu qui peut contenur plusieurs élements de food serait pas mal.
+
+## Traduction
+Configuration du fichier settings :
+Pour pouvoir utiliser la traduction il faut un peu modifier le fichier settings (common_settings.py dans mon cas).  
+![](traduction1.png)  
+Il faut tout d’abord définir la langue utilisée dans le code (normalement déjà définit dans le fichier de base), il faut définir toutes les langues qui vont être traduite. Et finalement définir ou vont se trouver les fichiers de traductions.
+Traduction dans les templates :
+Django fourni des tags pour l’utilisation de la traduction, pour pouvoir les utiliser il suffit d’ajouter :  
+![](traduction2.png)  
+Au début de votre fichier.
+Ensuite il suffit d’ajouter le tag tans avec chaque texte  
+![](traduction3.png)  
+Traduction dans les fichiers python :  
+Il faut importer ugettext_lazy  
+![](traduction4.png)  
+Puis ajouter un _ devant tous les fichiers à traduire.  
+![](traduction5.png)  
+Génératation du fichier de traduction :  
+Pour générer le fichier de traduction il faut lancer la commande  
+python manage.py makemessages -l 'fr'  
+Cette commande va générer un fichier .po ou vous pourrez traduire vos textes.  
+Il faut ensuite lancer la commande  
+python manage.py compilemessages  
+Pour traduire votre sites.  
+
+Lorsque j’ai lancé la commande makemessages j’ai eu une erreur qui disait que je n’avais pas GNU gettext. Pour l’ajouter sur windows il faut télécharger les fichier gettext-runtime et gettext-tools sur 
+https://ftp.gnome.org/pub/gnome/binaries/win32/dependencies/
+On extrait ensuite le fichier bin/ de chaque dossier pour les mettres dans un nouveau gettext-utils, on place ce dossier dans C:\Program Files, et finalement on ajoute une variable d’environnement qui point sur le dossier bin.
+
+
+## Progressive Web App (PWA)
+Lien : 
+* https://medium.com/beginners-guide-to-mobile-web-development/convert-django-website-to-a-progressive-web-app-3536bc4f2862
+* https://codelabs.developers.google.com/codelabs/your-first-pwapp/#1
+
+### Introduction
+
+Les PWA fournissent une application installable sur mobile et desktop.
+•	Fast & Reliable
+•	Installable
+•	Mobile & Desktop
+### Ajout de l’app pwa
+J’ai utilisé l’app pwa : https://github.com/silviolleite/django-pwa
+pip install django-pwa
+* On ajoute ensuite ‘pwa’ à INSTALLED_APPS dans les fichiers de settings (common_settings).
+* On ajoute ensuite la ligne path(‘’, include(‘pwa.urls’)) à urlpatterns dans le fichier freego/urls.py. 
+### Web App Manifest
+Il s’agit d’un fichier JSON qui vous permets de contrôler l’apparence qu’aura l’app pour l’utilisateurs.  
+Vous pouvez entre autres :
+•	Dire à votre navigateur que votre app s’ouvre dans une fenêtre autonome
+•	Définir la page que l’on souhaite ouvrir lorsqu’on ouvre l’app
+•	Définir l’apparence de l’app sur votre bureau (nom et icone)
+•	Définir un splash screen
+•	Définir l’orientation de l’app (portrait ou paysage)
+Ici on ne va pas le configurer dans un fichier JSON mais dans le fichier common_settings.py  
+![](common_settings.png)  
+### Ajout du service worker à l’app
+Avec le servie worker on va pouvoir ajouté les données au caches
+On va ensuite créer un fichier serviceworker.js et le définir dans le fichier common_settings.py :
+`PWA_SERVICE_WORKER_PATH = os.path.join(BASE_DIR, 'fridge/static/fridge/js', 'serviceworker.js')`
+On utilise finalement des meta tags pour enregistrer le service worker.  
+Vérification que le service worker est bien en train de tourner :  
+ ![](service-worker.png)  
+On fixe un nom de cache et la listes des fichiers à mettre en caches, on peut aussi directement mettre des urls comme /fridge/list, /home, etc.  
+![](files_to_caches.png)  
+![](life_cycle_sw.png)  
+
+Cycle de vie du Service worker :
+
+*	install event : est déclencher lors de l’exécution du serviceworker et ne l’est normalement qu’une fois par service worker.
+*	activate event : déclenché à chaque fois que le service worker est lancé. Le but est de remplacer les anciennes données par les nouvelles.
+*	fetch event : va récupérer les données depuis le cache. Dans le cas si dessous s’il n’y a rien on va retourné le template ‘offline’
+ 
+### Indexed DB
+Indexed DB permet de gérer des bases de données en caches.
+
+## Gestion des abonnements au freego
+J'ai créée une tables qui lie un utilisateurs à un freego, ainsi si on veux connaitre nos abonnements on à juste à filtrer la table selon notre utilisateur.
+
+## Vue.js
+### À la suite de la discussion avec M. Ducommun
+Deux manière d'utilisé Vue.js. Soit en l'intégrant au fichier html avec des cdn (pratique si on n'a besoins de vue.js que sur une petite partie du code). Soit en séparant le code en deux, une partie backend en django et une partie frontend avec Vue.js. Pour la partie django, il faudrait qu'elle soit restfull en utilisant djangorestframework.
+
+Un autre avantage d'utiliser Vue.js est de pouvoir faire une PWA plus complète et plus facilement.
+
+On peut continuer un seul serveur mais il faudra le paramétré différement (dans le cas ou on sépare le code en backend/frontend, sinon rien ne change)
+
+Décision prises:
+* Au début, utiliser vue.js uniquement pour la partie map et ensuite, si j'ai le temps, bien séparer le code en deux parties, backend et frontend en utilisant vue.js pour celle-ci.
+
+### Notifications
+TODO

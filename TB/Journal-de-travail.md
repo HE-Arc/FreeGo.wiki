@@ -1,4 +1,14 @@
 # Journal de travail
+## 15.06.2020
+* Discussion avec M. Ducommun sur l'utilisation de Vue.js
+* Continuer les recherches sur l'utilisation de vue.js
+
+## 11.06.2020 - 12.06.2020
+* Continuer les recherches sur l'utilisation de vue.js et des notifications avec django
+
+## 10.06.2020
+* Faire la gestion des abonnements à un freego
+
 ## 09.06.2020
 * Ajout de la photo pour la nourriture
 
