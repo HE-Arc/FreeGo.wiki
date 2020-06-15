@@ -178,19 +178,19 @@ Ils ont aussi sugéré qu'on puisse créer des "menu", ainsi une classe menu qui
 ## Traduction
 Configuration du fichier settings :
 Pour pouvoir utiliser la traduction il faut un peu modifier le fichier settings (common_settings.py dans mon cas).  
-![](traduction1.png)  
+![](Images/Rapport-continu/traduction1.png)  
 Il faut tout d’abord définir la langue utilisée dans le code (normalement déjà définit dans le fichier de base), il faut définir toutes les langues qui vont être traduite. Et finalement définir ou vont se trouver les fichiers de traductions.
 Traduction dans les templates :
 Django fourni des tags pour l’utilisation de la traduction, pour pouvoir les utiliser il suffit d’ajouter :  
-![](traduction2.png)  
+![](Images/Rapport-continu/traduction2.png)  
 Au début de votre fichier.
 Ensuite il suffit d’ajouter le tag tans avec chaque texte  
-![](traduction3.png)  
+![](Images/Rapport-continu/traduction3.png)  
 Traduction dans les fichiers python :  
 Il faut importer ugettext_lazy  
-![](traduction4.png)  
+![](Images/Rapport-continu/traduction4.png)  
 Puis ajouter un _ devant tous les fichiers à traduire.  
-![](traduction5.png)  
+![](Images/Rapport-continu/traduction5.png)  
 Génératation du fichier de traduction :  
 Pour générer le fichier de traduction il faut lancer la commande  
 python manage.py makemessages -l 'fr'  
@@ -229,17 +229,17 @@ Vous pouvez entre autres :
 •	Définir un splash screen
 •	Définir l’orientation de l’app (portrait ou paysage)
 Ici on ne va pas le configurer dans un fichier JSON mais dans le fichier common_settings.py  
-![](common_settings.png)  
+![](Images/Rapport-continu/common_settings.png)  
 ### Ajout du service worker à l’app
 Avec le servie worker on va pouvoir ajouté les données au caches
 On va ensuite créer un fichier serviceworker.js et le définir dans le fichier common_settings.py :
 `PWA_SERVICE_WORKER_PATH = os.path.join(BASE_DIR, 'fridge/static/fridge/js', 'serviceworker.js')`
 On utilise finalement des meta tags pour enregistrer le service worker.  
 Vérification que le service worker est bien en train de tourner :  
- ![](service-worker.png)  
+ ![](Images/Rapport-continu/service-worker.png)  
 On fixe un nom de cache et la listes des fichiers à mettre en caches, on peut aussi directement mettre des urls comme /fridge/list, /home, etc.  
-![](files_to_caches.png)  
-![](life_cycle_sw.png)  
+![](Images/Rapport-continu/files_to_caches.png)  
+![](Images/Rapport-continu/life_cycle_sw.png)  
 
 Cycle de vie du Service worker :
 
