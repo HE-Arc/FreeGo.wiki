@@ -1,4 +1,7 @@
 # Journal de travail
+## 17.06.2020
+* Ajout de notre position et redirection vers le fridge lorsqu'on clique sur un marker
+
 ## 16.06.2020
 * Ajouter la map et les points correspondants à l'emplacement des Free Go
 
