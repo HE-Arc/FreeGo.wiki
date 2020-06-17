@@ -1,4 +1,7 @@
 # Journal de travail
+## 16.06.2020
+* Ajouter la map et les points correspondants à l'emplacement des Free Go
+
 ## 15.06.2020
 * Discussion avec M. Ducommun sur l'utilisation de Vue.js
 * Continuer les recherches sur l'utilisation de vue.js
