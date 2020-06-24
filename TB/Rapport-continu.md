@@ -32,10 +32,12 @@
     - [Web App Manifest](#web-app-manifest)
     - [Ajout du service worker à l’app](#ajout-du-service-worker-à-lapp)
     - [Indexed DB](#indexed-db)
-  - [Gestion des abonnements au freego](#gestion-des-abonnements-au-freego)
+  - [Gestion des abonnements aux freegos](#gestion-des-abonnements-aux-freegos)
   - [Vue.js](#vuejs)
     - [À la suite de la discussion avec M. Ducommun](#à-la-suite-de-la-discussion-avec-m-ducommun)
-    - [Notifications](#notifications-1)
+  - [Notifications](#notifications-1)
+    - [Décisions](#décisions)
+    - [Implémentations](#implémentations)
 
 ## Discussion initial
 
@@ -264,5 +266,53 @@ On peut continuer un seul serveur mais il faudra le paramétré différement (da
 Décision prises:
 * Au début, utiliser vue.js uniquement pour la partie map et ensuite, si j'ai le temps, bien séparer le code en deux parties, backend et frontend en utilisant vue.js pour celle-ci.
 
-### Notifications
-TODO
+## Notifications
+Après quelques recherches, deux possibilités s'offre à moi:
+* Web Push Notifications : notifications depuis le serveur, le client ne va pas faire de requête au serveur pour savoir s'il à de nouvelles notifications, mais c'est le serveur qui va l'avertir. Possibilité d'affiché ces nouvelles notifications dans la bar de notification du téléphone.
+* Notification standard: C'est le client qui va demandé s'il à de nouvelle notification.
+
+### Décisions
+Les Web Push Notifications on l'avantage d'être plus proche d'une application native et de recevoir les notifications en temps réelle. Seulement il n'y a que très peut de doc sur l'implémentation de celle-ci avec django et c'est plus compliqué à mettre en place. Pour ses raisons j'ai décidé de d'abord partir sur des notifications standard et par la suite si j'ai le temps, j'implémenterez des web push notifications.
+
+### Implémentations
+Utilisation de l'app django *django-notifications* : https://github.com/django-notifications/django-notifications
+
+Suivi des étapes du README pour ajouter l'app au projet.
+
+Pour utilisé les notifications avec le django-rest-framework, implémenter la sérialisation dans serializers.py. Avec les champs : `fields = ['recipient', 'unread', 'target', 'verb']`
+
+Dans les templates, j'ai utilisé Vue.js : 
+
+```javascript
+var app = new Vue({
+  delimiters: ['[[', ']]'],
+  el: '#app-base',
+  data: () => ({
+    notifications: [],
+    user: null,
+    unread_notifications: []
+  }),
+  mounted() {
+    this.getNotifications()
+  },
+  methods: {
+    getNotifications: function () {
+      let api_url = "http://127.0.0.1:8000/api/notifications/";
+      axios
+        .get(api_url)
+        .then(response => {
+          this.notifications = response.data;
+          this.unread_notifications = this.notifications.filter(notification => notification.unread == true);
+          console.log(this.unread_notifications);
+        })
+        .catch(err => {
+          console.log(err);
+        })
+    }
+  }
+});
+```
+
+On peut voir que j'ai modifié les délimiteurs pour `[[, ]]` afin qu'il n'y ai pas de problèmes avec les templates django. On va récupérer les notifications depuis le serveur avec `axios.get(...)` puis modifié les données.
+
+On a ensuite plus qu'à l'utilisé dans le template avec `[[ notification ]]`
