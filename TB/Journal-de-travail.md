@@ -1,6 +1,15 @@
 # Journal de travail
+## 23.06.2020
+* Implémenter le système de notifications et commencer les recherches pour le système de donation et l'authentification avec le django-rest-framework
+
+## 22.06.2020
+* Recherche sur les différentes possibilités pour faire des notifications avec django
+
+## 18.06.2020 - 19.06.2020
+* Test pour évaluer la difficulté et le temps nécessaire pour passer la totalité du projet à Vue.js
+
 ## 17.06.2020
-* Ajout de notre position et redirection vers le fridge lorsqu'on clique sur un marker
+* Ajout de notre position et redirection vers le fridge lorsqu'on clique sur un marqueur
 
 ## 16.06.2020
 * Ajouter la map et les points correspondants à l'emplacement des Free Go
@@ -34,11 +43,11 @@
   * Correction de l'affichage de la liste des Free Go
 
 ## 01.06.2020 - 02.06.2020
-* Finir les droit utilisateurs
+* Finir les droits utilisateurs
 * Corriger certaines erreurs et ajouts de tests
 
 ## 30.05.2020
-* Correction de certaine erreurs
+* Correction de certaines erreurs
 * Commencer la gestion des droits utilisateurs
 
 ## 29.05.2020
@@ -86,7 +95,7 @@
 * Continuer de faire les interfaces
 
 ## 28.03.2020
-* Faire des interfaces graphique plus esthétiques
+* Faire des interfaces graphiques plus esthétiques
 
 ## 25.03.2020
 * Faire le use case
@@ -97,7 +106,7 @@
 
 ## 10.03.2020
 * Écrire le cahier des charges
-* Remplire journal continu
+* Remplir journal continu
 * Recherche Angular
 
 ## 05.03.2020
@@ -133,4 +142,4 @@ Rencontre avec M. Pasin et discussion sur le projet.
 
 ## 18.02.2020
 * Faire les deux versions du cahier des charges (pour le TB et pour la leçon d'app web)
-* Recherche sur les différentes technologies à utilisé
+* Recherche sur les différentes technologies à utiliser
