@@ -1,4 +1,46 @@
 # Journal de travail
+## 10.07.2020
+## 09.07.2020
+* Feuille d'inventaire
+* Nettoyage du code
+
+## 08.07.2020
+* Allergie
+* Intolérence et type de régime
+
+## 07.07.2020
+* Sponsor
+
+## 06.07.2020
+* Donation
+* Report de contenu illégal
+* Organiser test et les donner
+
+## 03.07.2020
+* Implémentation de la partie contacte
+* Traduction
+* Ajout de tests
+
+## 02.07.2020
+* Reset password
+
+## 01.07.2020
+* Déploiement du site et correction de quelque bug
+
+## 30.06.2020
+* Correction d'erreur en rapport avec vue, le token du login et les tests.
+
+## 29.06.2020
+* Utilisation de vue et de idb pour la liste de freego et de favoris
+
+## 26.06.2020
+* Utilisation de vue pour les notifications
+
+## 24.06.2020-25.06.2020
+* Continuer les recherches sur le système d'authentification de django.
+* Utilisation de JWT avec simpleJWT pour django
+* Implémentation de ce système
+
 ## 23.06.2020
 * Implémenter le système de notifications et commencer les recherches pour le système de donation et l'authentification avec le django-rest-framework
 
