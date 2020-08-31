@@ -1,0 +1,2 @@
+opening hours : https://stackoverflow.com/questions/28450106/business-opening-hours-in-django à 09h03 le 17.03
+				https://stackoverflow.com/questions/8128143/any-existing-solution-to-implement-opening-hours-in-django  à 09h20 le 17.03

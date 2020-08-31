@@ -1,0 +1,7 @@
+Corps: Futura Light
+Title: Futura
+
+Color(blue): 
+* red = 87
+* green = 161
+* blue = 173

@@ -1,5 +1,46 @@
 # Journal de travail
+## 24.07.2020
+* Finir le rapport
+* Organiser le wiki
+* Correction derniers bugs demandé par la mandante
+
+## 23.07.2020
+* Corrections des derniers bugs demandé par la mandante
+* Continuer rédaction rapport
+
+## 20.07.2020-22.07.2020
+* Continuer rédaction rapport
+* Corriger différentes erreurs
+
+
+## 17.07.2020
+* Modification de la fonctionnalité sur la flèche retour en arrière.
+* Remplacer token
+* Ajout d'une alert box
+* Ajout notifications
+* Continuer rédaction rapport
+
+
+## 15.07.2020-16.07.2020
+* Modifier le design de l'application pour le rendre plus ergonomique
+
+## 14.07.2020
+* correction erreurs address
+* Ajout des champs description et is_open à SpecialDay
+* Correction bugs réservation
+
+## 13.07.2020
+* Ajout du lien pour confirmer l'adresse email
+* Correction bug email template
+* Message box
+* Correction erreurs username
+
+
 ## 10.07.2020
+* Ajout de la description à la nourriture pour permettre d'avoir un menu
+* Correction bugs mail
+* Nettoyage code
+
 ## 09.07.2020
 * Feuille d'inventaire
 * Nettoyage du code
