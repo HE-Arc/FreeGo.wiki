@@ -12,8 +12,12 @@
 * [Nouveauté depuis la présentation](Nouveaute)
 * [Présentation](Présentation)
 
-## Travail de Bachelor
+## Travail de Bachelor - Gaël
 
 * [Cahier des charges](FreeGo-CdC-Bachelor)
 * [Journal de travail (Bachelor)](journal-de-travail)
 * [Rapport continu](rapport-continu)
+
+## Travail de Bachelor - Kevin
+
+* [Journal de bord](journal-de-bord)
