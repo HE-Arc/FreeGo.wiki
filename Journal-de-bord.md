@@ -25,4 +25,4 @@ https://github.com/SimpleJWT/django-rest-framework-simplejwt/issues/315
 et Pillow 7.1.1 non plus https://stackoverflow.com/questions/60590809/cannot-pip-install-pillow-7-on-python-3-9
 
 **A faire pour la prochaine**:
- - [ ] Refaire le setup de l'environnement avec python 3.8 au lieu de 3.9
+ - [x] Refaire le setup de l'environnement avec python 3.8 au lieu de 3.9
