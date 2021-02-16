@@ -21,3 +21,4 @@
 ## Travail de Bachelor - Kevin
 
 * [Journal de bord](journal-de-bord)
+* [Cahier des charges](cahier-des-charges)
