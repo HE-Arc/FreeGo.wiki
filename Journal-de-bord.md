@@ -41,5 +41,38 @@ Le principal avantage de pipenv par rapport à pip + venv est qu'il résout les 
 En voulant tester la version "live" ([https://application-freego.ch/#!](https://application-freego.ch/#!)). La connexion timeout sur desktop (firefox et chrome). Sur smartphone (android) ça m'affiche d'abord la page "you are offline" (après un temps de chargement anormalement long), la navigation marche - i.e. je peux accéder aux pages [https://application-freego.ch/home](https://application-freego.ch/home), [https://application-freego.ch/list](https://application-freego.ch/list), etc. via les boutons de la navbar. Par contre si je tape les urls précédentes directement dans la barre d'adresse du navigateur, ça ne marche pas. Il y a également du texte blanc qui est affiché (en "sur-impression") sur les pages et qui ne devraient pas être là.
 
 **Suite:** 
- - [ ] Tour d'horizon du projet avec Gaël afin de me montrer ce qui marche ou non actuellement (mercredi 17.02 à 10h)
- - [ ] Continuer le cahier des charges avec les infos de Gaël
+ - [x] Tour d'horizon du projet avec Gaël afin de me montrer ce qui marche ou non actuellement (mercredi 17.02 à 10h)
+ - [x] Continuer le cahier des charges avec les infos de Gaël
+
+
+## Mercredi 17.02.21
+
+### Séance "tour d'horizon" avec Gaël
+Il m'a montré les features implémentées dans le projet et on a discuté de nos observations sur l'état du projet afin de pouvoir dresser une liste de ce qu'il y a à améliorer. Le résultat de cette discussion est une première version du [Cahier des charges](cahier-des-charges).
+
+Il y a également quelques bugs que nous avons noté:
+* Le nombre de notifications ne fonctionne pas et semble afficher un nombre aléatoire
+* L'image devant être affichée lorsqu'il n y a pas de connexion à Internet ne s'affiche pas toujours (affichage après un long moment)
+* Lorsque le formulaire de création de frigo est invalide (arrive notamment lorsque le lieux n'est pas trouvé), le champ "image" se vide et l'utilisateur doit remettre l'image
+* Maël avait fait remarquer que le bouton "Contactez-nous" (envoi de mail à l'association depuis l'application en utilisant le mail de l'utilisateur connecté) pouvait poser problème dans certains cas
+* La carte (géolocalisation) revient sur la position de l'utilisateur toutes les x secondes sur android. Ce n'est pas voulu mais ce comportement n'est pas présent sur IOS
+* La version déployée de l'application ne marche pas pour une raison inconnue
+* Les images semblent ralentir considérablement l'application
+
+Suite à cette séance, il me semble bon de me documenter sur les [ViewSets](https://www.django-rest-framework.org/api-guide/viewsets/), Travis et éventuellement SonarCloud qui ont été utilisés jusqu'ici.
+
+### Rédaction de la première version du cahier des charges et début de planning
+La première version du cahier des charges à été envoyée au mentor pour revue avant de contacter les mandantes.
+
+Je pense plutôt partir su le planning de 12 semaines à plein temps. Cela ferait que le projet se terminera le vendredi 7 mai.
+* La première semaine s'occupe de la part "administrative" (rédaction de cahier des charges, planning, prises de contact, etc)
+* La deuxième est de la documentation préliminaire avant de commencer le projet et définir le "comment" de la résolution des tâches
+* Les 8 suivantes sont le développement effectif des tâches (prévoir quelque chose comme un diagramme de Gantt afin d'assurer le suivi des objectifs)
+* 1-2 semaines sont dédiées à la rédaction du rapport. Des parties du rapport pourraient toutefois êtres rédigées pendant le développement. De même, le présent journal de bord doit pouvoir me faciliter la rédaction finale
+* La dernière semaine est consacrée à la préparation de la présentation
+
+**A faire:**
+ - [ ] Prendre en compte les remarques du mentor et adapter le cahier des charges
+ - [ ] Prendre contact avec les mandantes afin de fixer une séance au courant de la semaine prochaine
+ - [ ] Fixer le planning
+ - [ ] Veille technologique Travis, SonarCloud, DjangoRestFramework(ViewSets)
