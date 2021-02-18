@@ -13,7 +13,7 @@ Reprendre le développement de l'application FreeGo afin de répondre aux nouvel
 Les objectifs principaux et secondaires sont listés par ordre de priorité.
 
 ### Objectifs principaux
-1. Séparer le backend (Django) du frontend (VueJS) en adaptant et en optimisant l’API déjà existante
+1. Séparer le backend (Django) du frontend (VueJS) en adaptant et en optimisant l’API déjà existante (voir la section "Contraintes")
 2. Ajouter un rôle « Bénévole » afin de mieux définir qui a accès à quoi
 3. Ajouter une feuille de suivi du nettoyage des frigos (date et visa de la personne ayant nettoyé le frigo)
 4. Mettre à jour le service permettant de réserver des repas. Ajouter une étape où l’utilisateur peut dire qu’il a récupéré la nourriture qu’il à précédemment réservé. Le personnel de l’association pourra ensuite valider le fait que le repas à bien été récupéré
