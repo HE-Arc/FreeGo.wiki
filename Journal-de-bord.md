@@ -1,5 +1,28 @@
 # Journal de bord - FreeGo WebApp (n° 220) - Kevin Laipe
 
+## Jeudi 18.02.21
+
+### Finalisation de la pré-version du cahier des charges et prise de rendez-vous pour la séance avec les mandantes
+Les observations du mentor ont été prises en compte concernant le cahier des charges (explication de l'intérêt de la séparation frontend vs backend dans la section Contraintes et l'ordre de priorité des tâches) et le wiki GitHub du projet (ordre antéchronologique notamment).
+
+Le cahier des charges a été envoyé aux mandantes afin de convenir une séance.
+
+### Questions pour la séance avec les mandantes
+**P** = objectifs principaux, **S** = objectifs secondaires
+* Demander une présentation rapide de l'association et une explication un peu plus détaillée du fonctionnement au niveau des frigos (qui fait quoi, comment les frigos sont gérés, etc)
+* **P2** Quel est le rôle du bénévole ? A quoi doit-il avoir accès ou non ?
+* **P3** Quels informations doivent figurer sur la feuille de nettoyages ?
+* **P4** Le gestionnaire du frigo _confirme_ la prise d'aliment par un utilisateur qui a dit avoir récupéré cet aliment ? (l'aliment ne disparait qu'après la confirmation du gestionnaire)
+* **P5** La liste des aliments était trop longue et ennuyeuse à remplir, donc on remplace par une photo et des menus. Quid des aliments "standalone" restant ? Les photos suffisent-elles ?
+* **S2** De quoi souhaite-t-on notifier chaque rôle ?
+
+### Ajout aux issues des bugs signalés hier et refresh des connaissances sur les [rôles/groupes Django](https://medium.com/djangotube/django-roles-groups-and-permissions-introduction-a54d1070544)
+Également créé un kanban vide pour le suivi du projet.
+
+**A faire:**
+ - [ ] Fixer le planning
+ - [ ] Veille technologique Travis, SonarCloud, DjangoRestFramework(ViewSets)
+
 ## Mercredi 17.02.21
 
 ### Séance "tour d'horizon" avec Gaël
@@ -27,8 +50,8 @@ Je pense plutôt partir su le planning de 12 semaines à plein temps. Cela ferai
 * La dernière semaine est consacrée à la préparation de la présentation
 
 **A faire:**
- - [ ] Prendre en compte les remarques du mentor et adapter le cahier des charges
- - [ ] Prendre contact avec les mandantes afin de fixer une séance au courant de la semaine prochaine
+ - [x] Prendre en compte les remarques du mentor et adapter le cahier des charges
+ - [x] Prendre contact avec les mandantes afin de fixer une séance au courant de la semaine prochaine
  - [ ] Fixer le planning
  - [ ] Veille technologique Travis, SonarCloud, DjangoRestFramework(ViewSets)
 
