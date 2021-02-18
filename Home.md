@@ -1,4 +1,10 @@
 # Free Go
+
+## Travail de Bachelor - Kevin
+
+* [Journal de bord](journal-de-bord)
+* [Cahier des charges](cahier-des-charges)
+
 ## Général
 
 * [Lancement d'une application Django](Lancement-d'une-application-Django)
@@ -17,8 +23,3 @@
 * [Cahier des charges](FreeGo-CdC-Bachelor)
 * [Journal de travail (Bachelor)](journal-de-travail)
 * [Rapport continu](rapport-continu)
-
-## Travail de Bachelor - Kevin
-
-* [Journal de bord](journal-de-bord)
-* [Cahier des charges](cahier-des-charges)
