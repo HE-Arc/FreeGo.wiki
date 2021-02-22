@@ -1,5 +1,30 @@
 # Journal de bord - FreeGo WebApp (n° 220) - Kevin Laipe
 
+## Lundi 22.02.21
+
+### Lecture diagonale de la [documentation Travis](https://docs.travis-ci.com/user/for-beginners/)
+Travis est un outil d'intégration continue. Il sert à déployer régulièrement les petits changements d'un projet directement sur le serveur web de l'application. Il build et teste les changements automatiquement. Si les tests passent, le build est un succès et est déployé sur le serveur web.
+
+Si l'application est effectivement utilisée actuellement, ça serait une très bonne chose de l'utiliser - i.e. quasiment indispensable de faire de l'intégration continue en fait.
+Et même si elle ne l'est pas, on va faire comme si parce que le but du projet est de se rapprocher d'un cas "réel".
+
+### Documentation [SonarCloud](https://sonarcloud.io/documentation)
+Va de pair avec un outil d'intégration continue. Il fait des analyse de code statiques pour s'assurer qu'il n'y ait pas d'erreurs "bêtes" qui pourraient poser ultérieurement problème et ainsi augmenter la qualité générale du code du projet et sa maintenabilité.
+
+### Vidéo [Django REST Framework](https://www.youtube.com/watch?v=Gt6srPibsjo)
+Je n'arrivais pas à lire [DjangoRestFramework(ViewSets)](https://www.django-rest-framework.org/api-guide/viewsets/) du coup j'ai regardé une vidéo pour me donner un peu plus d'intérêt à lire.
+
+De ce que je comprend pour le moment, les Viewsets sont des Views sans methodes get(), post()... mais étant tout de même RESTful en utilisant un Serializer et un Router pour accéder/modifier les models. Ça fait donc le job CRUD sans devoir trop s'en soucier. Je continuerai mes recherches là-dessus.
+
+**Séances:**
+- [ ] Mardi 23 février 10h: séance hebdomadaire avec le mentor
+- [ ] Mercredi 24 février 10h: séance avec les mandantes
+
+**A faire:**
+ - [ ] Fixer le planning
+ - [ ] Veille technologique [DjangoRestFramework(ViewSets)](https://www.django-rest-framework.org/api-guide/viewsets/)
+
+
 ## Jeudi 18.02.21
 
 ### Finalisation de la pré-version du cahier des charges et prise de rendez-vous pour la séance avec les mandantes
@@ -21,7 +46,7 @@ Le cahier des charges a été envoyé aux mandantes afin de convenir une séance
 
 **A faire:**
  - [ ] Fixer le planning
- - [ ] Veille technologique Travis, SonarCloud, DjangoRestFramework(ViewSets)
+ - [x] Veille technologique Travis, SonarCloud, DjangoRestFramework(ViewSets)
 
 ## Mercredi 17.02.21
 
@@ -42,7 +67,7 @@ Suite à cette séance, il me semble bon de me documenter sur les [ViewSets](htt
 ### Rédaction de la première version du cahier des charges et début de planning
 La première version du cahier des charges à été envoyée au mentor pour revue avant de contacter les mandantes.
 
-Je pense plutôt partir su le planning de 12 semaines à plein temps. Cela ferait que le projet se terminera le vendredi 7 mai.
+Je pense plutôt partir sur le planning de 12 semaines à plein temps. Cela ferait que le projet se terminera le vendredi 7 mai.
 * La première semaine s'occupe de la part "administrative" (rédaction de cahier des charges, planning, prises de contact, etc)
 * La deuxième est de la documentation préliminaire avant de commencer le projet et définir le "comment" de la résolution des tâches
 * Les 8 suivantes sont le développement effectif des tâches (prévoir quelque chose comme un diagramme de Gantt afin d'assurer le suivi des objectifs)
