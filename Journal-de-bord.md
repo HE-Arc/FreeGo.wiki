@@ -1,5 +1,36 @@
 # Journal de bord - FreeGo WebApp (n° 220) - Kevin Laipe
 
+## Mardi 23.02.21
+
+### Lecture de [DjangoRestFramework(ViewSets)](https://www.django-rest-framework.org/api-guide/viewsets/)
+Confirmation de mes observations sur la vidéo du lundi 22 avec ajout que la config url est également gérée automatiquement.
+
+J'ai repéré des inconsistances à ce niveau (la configuration url) dans le projet. La liste des frigos se trouve à /list tandis que le frigo 1 se trouve /food/1/list/ (vue utilisateur) et /store/1 (vue administrateur)... Il faudra certainement revoir cette configuration url pour avoir une structure propre.
+
+Ajout de l'[issue #168](/HE-Arc/FreeGo/issues/168) sur le repo.
+
+### Séance avec le mentor
+- Suggestion de donner un type (admin, dev, doc...) et un temps à chaque entrée du journal de bord
+    - Je l'avais fait lors du premier TB et ne suis pas convaincu d'un avantage concret à le faire au niveau du suivi de l'avancement, mis-à-part les stats, monitoring, etc.
+- Poser des questions moins ouvertes/plus ciblées afin d'éviter les oublis sur des questions ouvertes et faciliter le partage de la vision du projet
+    - Très bonne remarque. Je formulerai mes questions pour les rendre plus ciblées
+- Établissement de PV après les séances à faire valider par les mandantes
+    - Rédiger un PV de chaque séance à faire suivre par mail aux mandantes pour validation des décisions prises au cour de la séance. "En l'absence de demande de modification du PV d'ici 7 jours, celui-ci sera considéré comme validé"
+
+### Préparation à la séance avec les mandantes
+- Pour quelle raison avoir arrêté de payer l'hébergement du site ?
+- Quand est-ce que le site pourra être hébergé ?
+- Demander si elles ont les credentials du serveur d'hébergement, sinon voir avec Gaël
+- A laquelle des mandantes s’adresser en cas de question ?
+- ...
+
+**Séances:**
+- [ ] Mercredi 24 février 10h: séance avec les mandantes
+
+**A faire:**
+ - [ ] Fixer le planning
+
+
 ## Lundi 22.02.21
 
 ### Lecture diagonale de la [documentation Travis](https://docs.travis-ci.com/user/for-beginners/)
@@ -17,12 +48,12 @@ Je n'arrivais pas à lire [DjangoRestFramework(ViewSets)](https://www.django-res
 De ce que je comprend pour le moment, les Viewsets sont des Views sans methodes get(), post()... mais étant tout de même RESTful en utilisant un Serializer et un Router pour accéder/modifier les models. Ça fait donc le job CRUD sans devoir trop s'en soucier. Je continuerai mes recherches là-dessus.
 
 **Séances:**
-- [ ] Mardi 23 février 10h: séance hebdomadaire avec le mentor
+- [x] Mardi 23 février 10h: séance hebdomadaire avec le mentor
 - [ ] Mercredi 24 février 10h: séance avec les mandantes
 
 **A faire:**
  - [ ] Fixer le planning
- - [ ] Veille technologique [DjangoRestFramework(ViewSets)](https://www.django-rest-framework.org/api-guide/viewsets/)
+ - [x] Veille technologique [DjangoRestFramework(ViewSets)](https://www.django-rest-framework.org/api-guide/viewsets/)
 
 
 ## Jeudi 18.02.21
