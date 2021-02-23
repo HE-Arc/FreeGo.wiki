@@ -18,11 +18,20 @@ Ajout de l'[issue #168](/HE-Arc/FreeGo/issues/168) sur le repo.
     - Rédiger un PV de chaque séance à faire suivre par mail aux mandantes pour validation des décisions prises au cour de la séance. "En l'absence de demande de modification du PV d'ici 7 jours, celui-ci sera considéré comme validé"
 
 ### Préparation à la séance avec les mandantes
+**P** = objectifs principaux, **S** = objectifs secondaires
+- Demander une présentation rapide de l'association et une explication un peu plus détaillée du fonctionnement au niveau des frigos (qui fait quoi, comment les frigos sont gérés, etc)
 - Pour quelle raison avoir arrêté de payer l'hébergement du site ?
 - Quand est-ce que le site pourra être hébergé ?
 - Demander si elles ont les credentials du serveur d'hébergement, sinon voir avec Gaël
+* **P2** Quel est le rôle du bénévole ? A quoi doit-il avoir accès ou non ?
+* **P3** Quels informations doivent figurer sur la feuille de nettoyages ? Date, personne qui nettoie
+* **P4** Le gestionnaire du frigo _confirme_ la prise d'aliment par un utilisateur qui a dit avoir récupéré cet aliment ? (l'aliment ne disparait qu'après la confirmation du gestionnaire)
+* **P5** La liste des aliments était trop longue et ennuyeuse à remplir, donc on remplace par une photo et des menus. Quid des aliments "standalone" restant ? Les photos suffisent-elles ?
+* **S2** De quoi souhaite-t-on notifier chaque rôle ? 
+    * Admin: Prise d'aliment par un utilisateur ?
+    * Bénévole: demande de nettoyage envoyée par l'utilisateur ?
+    * Utilisateur: Remplissage d'un frigo 'favori', changement d'horaire ?
 - A laquelle des mandantes s’adresser en cas de question ?
-- ...
 
 **Séances:**
 - [ ] Mercredi 24 février 10h: séance avec les mandantes
