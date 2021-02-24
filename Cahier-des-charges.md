@@ -1,4 +1,4 @@
-# Cahier des charges - FreeGo WebApp (projet n° 220) - version 0.2 (pas validée)
+# Cahier des charges - FreeGo WebApp (projet n° 220) - version 0.3 (pas validée)
 
 ## Situation initiale
 FreeGo est une association neuchâteloise à but non lucratif qui à comme objectifs d'aider les personnes en situations de précarité, ainsi que de diminuer le gaspillage alimentaire.
@@ -14,17 +14,21 @@ Les objectifs principaux et secondaires sont listés par ordre de priorité.
 
 ### Objectifs principaux
 1. Séparer le backend (Django) du frontend (VueJS) en adaptant et en optimisant l’API déjà existante (voir la section "Contraintes")
-2. Ajouter un rôle « Bénévole » afin de mieux définir qui a accès à quoi
-3. Ajouter une feuille de suivi du nettoyage des frigos (date et visa de la personne ayant nettoyé le frigo)
-4. Mettre à jour le service permettant de réserver des repas. Ajouter une étape où l’utilisateur peut dire qu’il a récupéré la nourriture qu’il à précédemment réservé. Le personnel de l’association pourra ensuite valider le fait que le repas à bien été récupéré
-5. Remplacer la liste des aliments par une liste de "menus" + photos du contenu du frigo
-6. Documenter le projet en profondeur afin de faciliter l'ajout de nouvelles fonctionnalité par des développeurs futurs
+2. Intégration de la carte Google My Maps pour afficher les frigos
+3. Remplacer la liste des aliments par une liste de "menus" + photos du contenu du frigo
+4. Améliorer l'expérience utilisateur en améliorant le confort de navigation (interface mais également en mettant en place un routage des urls cohérent)
+5. Améliorer le système de notifications et sa configuration, notamment l'approvisionnement et les changement d'horaire des frigos "favoris". Éventuellement la création d'un nouveau frigo dans la région
+6. Les administrateurs de l'association doivent pouvoir créer des frigos sans limitations
+7. Documenter le projet en profondeur afin de faciliter l'ajout de nouvelles fonctionnalité par des développeurs futurs
 
 ### Objectifs secondaires
-1. Améliorer l'expérience utilisateur en affichant par exemple le nombre de menus réservés et en améliorant le confort de navigation en général
-2. Améliorer le système de notifications et sa configuration
-3. Analyser et éventuellement répondre aux autres demandes des mandantes
-4. Investiguer le problème d'échange de mail du bouton "nous contacter" (nature du problème, conséquences et mesures à prendre)
+1. Afficher les informations allergéniques des menus et aliments
+2. Mettre les sponsors en avant sur l'application
+3. Ajouter la possibilité de faire des dons via Twint
+4. Sectorisation des frigos selon un rayon paramétrable autour de la position de l'utilisateur
+5. Le mail de confirmation de création de création de compte est incompréhensible
+6. Investiguer le problème d'échange de mail du bouton "nous contacter" (nature du problème, conséquences et mesures à prendre)
+7. Analyser et éventuellement répondre aux autres demandes des mandantes
 
 ## Contraintes
 L'objectif principal n°1 (séparation du frontend et du backend) n'est pas une nouvelle fonctionnalité mais est toutefois d'un grand intérêt pour le futur de l'application. En effet, la réalisation de cette tâche simplifiera et accélèrera le développement de nouvelles fonctionnalités, rendra le projet plus facilement accessible à de nouveaux développeurs qui ne sont pas familiers du projet, et aidera à corriger d'éventuels bugs. C'est pourquoi cet objectif figure en haut de la liste.
