@@ -27,7 +27,7 @@ Les objectifs principaux et secondaires sont listés par ordre de priorité.
 3. Ajouter la possibilité de faire des dons via Twint
 4. Sectorisation des frigos selon un rayon paramétrable autour de la position de l'utilisateur
 5. Déploiement de l'application chez un service d'hébergement (Infomaniak)
-6. Le mail de confirmation de création de compte est incompréhensible
+6. Rendre le mail de confirmation de création de compte plus compréhensible
 7. Investiguer le problème d'échange de mail du bouton "nous contacter" (nature du problème, conséquences et mesures à prendre)
 8. Analyser et éventuellement répondre aux autres demandes des mandantes
 
