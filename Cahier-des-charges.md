@@ -26,7 +26,7 @@ Les objectifs principaux et secondaires sont listés par ordre de priorité.
 2. Mettre les sponsors en avant sur l'application
 3. Ajouter la possibilité de faire des dons via Twint
 4. Sectorisation des frigos selon un rayon paramétrable autour de la position de l'utilisateur
-5. Le mail de confirmation de création de création de compte est incompréhensible
+5. Le mail de confirmation de création de compte est incompréhensible
 6. Investiguer le problème d'échange de mail du bouton "nous contacter" (nature du problème, conséquences et mesures à prendre)
 7. Analyser et éventuellement répondre aux autres demandes des mandantes
 
