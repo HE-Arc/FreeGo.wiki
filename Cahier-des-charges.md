@@ -17,7 +17,7 @@ Les objectifs principaux et secondaires sont listés par ordre de priorité.
 2. Intégration de la carte Google My Maps pour afficher les frigos
 3. Remplacer la liste des aliments par une liste de "menus" + photos du contenu du frigo
 4. Améliorer l'expérience utilisateur en améliorant le confort de navigation (interface mais également en mettant en place un routage des urls cohérent)
-5. Améliorer le système de notifications et sa configuration, notamment l'approvisionnement et les changement d'horaire des frigos "favoris". Éventuellement la création d'un nouveau frigo dans la région
+5. Améliorer le système de notifications et sa configuration, notamment l'approvisionnement et les changements d'horaire des frigos "favoris". Éventuellement la création d'un nouveau frigo dans la région si cela dessert correctement l'utilisateur
 6. Les administrateurs de l'association doivent pouvoir créer des frigos sans limitations
 7. Documenter le projet en profondeur afin de faciliter l'ajout de nouvelles fonctionnalité par des développeurs futurs
 
