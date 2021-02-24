@@ -1,5 +1,28 @@
 # Journal de bord - FreeGo WebApp (n° 220) - Kevin Laipe
 
+## Mercredi 24.02.21
+
+### Séance avec les mandantes
+Le [procès-verbal](PV-24.02.21) de la séance explique les décisions prises lors de la séance.
+
+Le cahier des charges mis à jour et le procès-verbal ont été transmis aux mandantes pour validation.
+
+### My Maps
+La mandante m'a transmis la carte [My Maps de Free Go](https://www.google.com/maps/d/u/1/viewer?mid=1hc3fe23eojoXxayFh9kONc6v6ezx558u&ll=46.5560291417113%2C6.539986505267148&z=11).
+
+Visiblement, il est possible de l'intégrer dans un site web comme n'importe quelle [carte Google Map](https://www.businessinsider.fr/us/how-to-embed-google-map).
+
+
+### Planning
+Mise en place presque finie du [diagramme de Gantt](https://www.casimages.com/i/210224045635280668.png.html).
+
+### Hébergement pour le site
+Demande de container Django envoyée au labinfo
+
+**A faire:**
+- [ ] Finir le diagramme de Gantt, éventuellement trouver un outil mieux pour le faire
+
+
 ## Mardi 23.02.21
 
 ### Lecture de [DjangoRestFramework(ViewSets)](https://www.django-rest-framework.org/api-guide/viewsets/)
@@ -34,7 +57,7 @@ Ajout de l'[issue #168](/HE-Arc/FreeGo/issues/168) sur le repo.
 - A laquelle des mandantes s’adresser en cas de question ?
 
 **Séances:**
-- [ ] Mercredi 24 février 10h: séance avec les mandantes
+- [x] Mercredi 24 février 10h: séance avec les mandantes
 
 **A faire:**
  - [ ] Fixer le planning
