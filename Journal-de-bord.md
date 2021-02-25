@@ -1,5 +1,11 @@
 # Journal de bord - FreeGo WebApp (n° 220) - Kevin Laipe
 
+## Jeudi 25.02.21
+
+### Planning
+Planning fixé avec ce [diagramme de Gantt](https://ibb.co/Ns3QMTB).
+
+
 ## Mercredi 24.02.21
 
 ### Séance avec les mandantes
@@ -20,7 +26,7 @@ Mise en place presque finie du [diagramme de Gantt](https://www.casimages.com/i/
 Demande de container Django envoyée au labinfo
 
 **A faire:**
-- [ ] Finir le diagramme de Gantt, éventuellement trouver un outil mieux pour le faire
+- [x] Finir le diagramme de Gantt, éventuellement trouver un outil mieux pour le faire
 
 
 ## Mardi 23.02.21
