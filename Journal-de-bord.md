@@ -5,6 +5,27 @@
 ### Planning
 Planning fixé avec ce [diagramme de Gantt](https://ibb.co/Ns3QMTB).
 
+- 2 premières semaines utilisées pour la partie "administrative" du projet (prise de contact, cahier des charges, planning...)
+- l'idée est de montrer un premier état d'avancement le mercredi 17 mars aux mandantes (séparation front/back, carte My Maps intégrée, photos et menus) sur le container préparé par le labinfo (le cas échéant)
+- Ensuite de faire de l'intégration continue des différents objectifs jusqu'au 23 août
+- L'application sera déployée chez Infomaniak durant la semaine du 26 au 30 août 
+- Du 19 au 30 août, rédaction du rapport avec pré-version le 23 (minimum structure du rapport et quelques paragraphes et schémas)
+- la semaine du 3 au 7 avril est exclusivement réservée à la préparation de la soutenance (date à déterminer), éventuellement quelques hotfix de dernière minute...
+
+### Vue.js 
+J'ai installé Vue.js, Node.js, npm... sur ma machine et ai commencé à mettre les mains dans le projet pour séparer le frontend et backend.
+
+J'ai notamment utilisé [cet article](https://www.sitepoint.com/web-app-prototype-django-vue/) pour m'aider à comprendre les tenants et aboutissants de Vue.js, et donc ce qu'il faut concrètement faire pour accomplir ce premier objectif:
+
+- Faire des Vue Components
+- Créer des Vuex.Store() pour accéder à la DB
+- Adapter les templates pour utiliser ces Vuex.Store()
+- S'il y a le temps, utiliser Vue Router (matching de routes nestés dynamiques, donc Single Page Application), mais je voulais d'abords revoir la config url avec Django-REST-Framework
+
+**A faire:**
+- [ ] Regarder un tutorial Vue.js
+- [ ] Commencer la séparation frontend/backend
+
 
 ## Mercredi 24.02.21
 
