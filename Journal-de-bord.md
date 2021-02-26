@@ -1,5 +1,10 @@
 # Journal de bord - FreeGo WebApp (n° 220) - Kevin Laipe
 
+## Vendredi 26.02.21
+
+### Séparation frontend/backend
+Cette [vidéo](https://www.youtube.com/watch?v=7GWKv03Osek) est exactement ce qu'on veut faire pour séparer le frontend (Vue.js) du backend (Django) avec une API Django REST Framework.
+
 ## Jeudi 25.02.21
 
 ### Planning
@@ -23,7 +28,7 @@ J'ai notamment utilisé [cet article](https://www.sitepoint.com/web-app-prototyp
 - S'il y a le temps, utiliser Vue Router (matching de routes nestés dynamiques, donc Single Page Application), mais je voulais d'abords revoir la config url avec Django-REST-Framework
 
 **A faire:**
-- [ ] Regarder un tutorial Vue.js
+- [x] Regarder un tutorial Vue.js
 - [ ] Commencer la séparation frontend/backend
 
 
