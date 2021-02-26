@@ -5,6 +5,16 @@
 ### Séparation frontend/backend
 Cette [vidéo](https://www.youtube.com/watch?v=7GWKv03Osek) est exactement ce qu'on veut faire pour séparer le frontend (Vue.js) du backend (Django) avec une API Django REST Framework.
 
+J'ai pas mal feuilleté la [documentation de Vue.js (v2)](https://vuejs.org/v2/guide/) et ai commencé à comprendre comment créer/utiliser des Vue components "monopage" (html, js, css dans un seul fichier .vue). Je cherche comment transposer correctement les templates html de Django dans ces Vue components (le langage de template ('{% %}', etc...) n'est pas interprété dans le .vue)
+
+### API REST
+L'API déjà existante interface les **frigos** ainsi que les **notifications** pour le moment. La vidéo linkée ci-dessus montre comment taper dans l'API depuis le frontend
+
+**A faire:**
+- [ ] Finir la Vue component pour la homepage
+- [ ] Trouver un "bon" moyen de passer des templates html Django au frontenf Vue.js
+
+
 ## Jeudi 25.02.21
 
 ### Planning
@@ -29,7 +39,7 @@ J'ai notamment utilisé [cet article](https://www.sitepoint.com/web-app-prototyp
 
 **A faire:**
 - [x] Regarder un tutorial Vue.js
-- [ ] Commencer la séparation frontend/backend
+- [x] Commencer la séparation frontend/backend
 
 
 ## Mercredi 24.02.21
