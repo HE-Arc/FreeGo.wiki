@@ -1,5 +1,11 @@
 # Journal de bord - FreeGo WebApp (n° 220) - Kevin Laipe
 
+## Lundi 01.03.21
+
+### Gestion de projet
+Ajout des issues au projet github et début de la [première issue](/HE-Arc/FreeGo/issues/169).
+
+
 ## Vendredi 26.02.21
 
 ### Séparation frontend/backend
