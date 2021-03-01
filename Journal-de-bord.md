@@ -12,7 +12,7 @@ L'API déjà existante interface les **frigos** ainsi que les **notifications** 
 
 **A faire:**
 - [ ] Finir la Vue component pour la homepage
-- [ ] Trouver un "bon" moyen de passer des templates html Django au frontenf Vue.js
+- [ ] Trouver un "bon" moyen de passer des templates html Django au frontend Vue.js
 
 
 ## Jeudi 25.02.21
