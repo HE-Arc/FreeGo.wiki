@@ -5,6 +5,24 @@
 ### Gestion de projet
 Ajout des issues au projet github et début de la [première issue](/HE-Arc/FreeGo/issues/169).
 
+### Séparation backend/frontend
+J'ai réfléchi à l'approche des single files components (fichier .vue) vs vue components "normaux" (fichiers .html). Après quelques tests et recherches, l'approche single file me parait la meilleure pour une séparation claire. J'ai encore un peu de peine à trier ce qui a déjà été fait niveau frontend Django (ce qu'il faut enlever, modifier, garder presque tel quel) et de comment transposer ça en Vue.js. 
+
+### Mockup
+J'ai fait un [mockup](https://www.casimages.com/i/210301052101986144.png.html) minimaliste du site (version desktop) qui m'a permis de me poser quelques questions auxquelles il faudra répondre:
+- Il est facile d'intégrer la map My Maps dans le site, mais est-il possible de pomper les frigos inscrits sur cette map pour peupler la DB ? Si oui, c'est un immense gain de temps pour l'association comme toutes leurs infos seraient directement récupérées depuis My Maps. Dans ce cas, il y a 4 use cases:
+    1. Visiteur non-connecté: voir les frigos et leur contenus
+    2. Visiteur connecté: idem + favoriser des frigos
+    3. Gestionnaire de frigo: idem + modifier le contenu de son/ses frigos
+    4. Administrateur: promouvoir le visiteur connecté au statut de gestionnaire
+- Si ce n'est pas possible, il faut soit rajouter une fonctionnalité à l'administrateur (donc toute l'interface qui va avec): Créer des frigos
+
+Après quelques essais, j'ai constaté qu'on peut ajouter également des photos sur My Maps. Ainsi une autre possibilité est que les photos soient directement mises sur My Maps. Dans ce cas même pas besoin d'une table pour les frigos dans la DB, mais il faut faire confiance que les gestionnaires ne cassent pas la carte My Maps.
+
+**A faire:**
+- [ ] Discuter avec le superviseur de l'intégration my maps lors de la séance hébdomadaire
+    - Faire suivre aux mandantes si le gain d'ergonomie leur est bénéfique
+- [ ] Suivre pas à pas [la vidéo de vendredi](https://www.youtube.com/watch?v=7GWKv03Osek) pour accèder le backend depuis le frontend
 
 ## Vendredi 26.02.21
 
