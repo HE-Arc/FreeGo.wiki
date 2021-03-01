@@ -35,7 +35,7 @@ J'ai notamment utilisé [cet article](https://www.sitepoint.com/web-app-prototyp
 - Faire des Vue Components
 - Créer des Vuex.Store() pour accéder à la DB
 - Adapter les templates pour utiliser ces Vuex.Store()
-- S'il y a le temps, utiliser Vue Router (matching de routes nestés dynamiques, donc Single Page Application), mais je voulais d'abords revoir la config url avec Django-REST-Framework
+- S'il y a le temps, utiliser Vue Router (matching de routes nestés dynamiques, donc Single Page Application), mais je voulais d'abord revoir la config url avec Django-REST-Framework
 
 **A faire:**
 - [x] Regarder un tutorial Vue.js
