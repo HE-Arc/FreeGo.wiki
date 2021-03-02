@@ -1,14 +1,14 @@
-# Cahier des charges - FreeGo WebApp (projet n° 220) - version 0.3 (pas validée)
+# Cahier des charges - Free Go WebApp (projet n° 220) - version 1.0 (validée)
 
 ## Situation initiale
-FreeGo est une association neuchâteloise à but non lucratif qui à comme objectifs d'aider les personnes en situations de précarité, ainsi que de diminuer le gaspillage alimentaire.
+Free Go est une association neuchâteloise à but non lucratif qui à comme objectifs d'aider les personnes en situations de précarité, ainsi que de diminuer le gaspillage alimentaire.
 
 Pour ce faire, ils mettent à disposition des frigos, mis en place grâce à des soutiens (entreprises, privés, sponsors, etc.), où il est possible de  donner les invendus ou de faire des dons alimentaires.
 
 L'application développée dans le cadre de ce projet doit faciliter la gestion des frigos pour les bénévoles et promouvoir leur accès aux personnes en ayant besoin.
 
 ## Buts visés
-Reprendre le développement de l'application FreeGo afin de répondre aux nouvelles demandes et assurer la maintenabilité de l'application.
+Reprendre le développement de l'application Free Go afin de répondre aux nouvelles demandes et assurer la maintenabilité de l'application.
 
 Les objectifs principaux et secondaires sont listés par ordre de priorité.
 
