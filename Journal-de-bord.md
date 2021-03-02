@@ -62,8 +62,16 @@ J'ai changé le [planning](https://www.casimages.com/i/210302025041959781.png.ht
     4. Rendu du projet le 7 mai
 - J'ai raccourcis le temps pour la préparation de la soutenance, ce qui a permis de faire de la place pour les jours tampons après les milestones
 
-**A faire:**
+### Mockup
+J'ai fait un mockup version mobile plus complet que le précédant. Notamment l'ajout des notifications (mise à jour du contenu du frigo et horaires spéciaux par les gestionnaires) et des informations allergéniques.
 
+Faire ce mockup a encore fait surgir la question des horaires et des notifications. L'horaire normal est dans la description My Maps (donc pas modifiable par le gestionnaire en l'état), j'ai donc ajouté pour le gestionnaire un champ supplémentaire "panneau d'affichage" qui s'affichera en plus de la description My Maps sur la page de son frigo.
+
+Lorsqu'on se connecte, on a un compte "standard": le seul + est de pouvoir "favoriser" un frigo et ainsi être notifié du changement de contenu et du changement du "panneau d'affichage". L'administrateur du site peut promouvoir un utilisateur "standard" en "gestionnaire" d'un frigo: le gestionnaire peut modifier le contenu du frigo ainsi que son panneau d'affichage. L'administrateur fait cette manipulation sur l'interface admin de Django.
+
+**A faire:**
+- [ ] Séance pour discuter du mockup avec la mandante et confirmer la validation du cahier des charges
+- [ ] Recommencer le projet de zéro en commençant par les deux app frontend/backend
 
 ## Lundi 01.03.21
 
@@ -85,7 +93,7 @@ J'ai fait un [mockup](https://www.casimages.com/i/210301052101986144.png.html) m
 Après quelques essais, j'ai constaté qu'on peut ajouter également des photos sur My Maps. Ainsi une autre possibilité est que les photos soient directement mises sur My Maps. Dans ce cas même pas besoin d'une table pour les frigos dans la DB, mais il faut faire confiance que les gestionnaires ne cassent pas la carte My Maps.
 
 **A faire:**
-- [ ] Discuter avec le superviseur de l'intégration my maps lors de la séance hébdomadaire
+- [x] Discuter avec le superviseur de l'intégration my maps lors de la séance hebdomadaire
     - Faire suivre aux mandantes si le gain d'ergonomie leur est bénéfique
 - [ ] Suivre pas à pas [la vidéo de vendredi](https://www.youtube.com/watch?v=7GWKv03Osek) pour accèder le backend depuis le frontend
 
