@@ -48,6 +48,8 @@ Il serait également souhaitable de pouvoir cliquer sur les frigos sur la carte 
 #### Administratif
 Proposer à la mandante une séance que lorsque il y a suffisamment de nouvelles choses à montrer pour les retours. Selon le planning, une fois toute les 2-3 semaines devrait être une bonne option.
 
+Confirmer à la mandante que le cahier des charges et PV son validés puisqu'elle n'a pas donné de nouvelles.
+
 ### My Maps
 L'option 2 ci-dessus (_Trouver un moyen de récupérer le fichier kml à jour automatiquement (flux RSS lors d'un changement ? URL fixe pour download le kml  via tâche cron/lors de changement ?_) me semble être possible avec une tâche cron. My Maps propose un "fichier KML de lien réseau" qui permet de retrouver le KML de la carte My Maps à jour via ce lien réseau.
 
