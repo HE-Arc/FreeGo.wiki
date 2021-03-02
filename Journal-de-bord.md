@@ -11,7 +11,47 @@ Je vois deux solutions:
 1. Avoir un lien vers l'url du frigo dans la description du lieu (i.e. du free go) dans My Maps
 2. Utiliser une autre carte que My Maps. Une qui permettrait de créer des lieux dessus, et de modifier le comportement lors d'un clic sur ces lieux 
 
-Je n'ai jamais travaillé avec des .kml/kmz, ce qui me fait dire qu'il faudra faire attention au temps que prendra cette tâche dans la plannification (2 jours selon planification originale).
+Je n'ai jamais travaillé avec des .kml/kmz, ce qui me fait dire qu'il faudra faire attention au temps que prendra cette tâche dans la planification (2 jours selon planification originale).
+
+### Séance avec le superviseur
+#### Planning
+Il faut améliorer la capacité de suivi de l'avancement:
+- Ajouter des milestones
+- Prévoir 1 jour tampon après ces milestones pour corriger les bugs 
+- Alternative pas retenue: Fractionner entre un MVP minimal "quick & dirty" puis revenir dessus plus tard pour polir.
+- Raccourcir le temps prévu pour la préparation de la soutenance
+
+#### Mockup
+L'application est voulue mobile, du coup il faut faire un mockup mobile. Pas desktop.
+
+#### Séparation frontend/backend
+Il faudra sûrement recommencer de zéro pour pouvoir correctement séparer frontend et backend. Le fait que le but de l'application est passé de "gestionnaire de frigo" à "vitrine de frigos", qu'on souhaite utiliser My Maps comme "interface administrateur" et que la mandante est peu satisfaite de l'application actuelle vont également dans le sens de reprendre de zéro.
+
+Les Vue components monopages (fichiers .vue) sont effectivement ce qu'il faut utiliser pour le frontend.
+
+Il y aura 2 app distinctes:
+- backend: Django REST Framework qui mettra à disposition les données de la DB
+- frontend: Vue JS qui génère le code html via javascript (côté client) et viens taper dans l'API REST (le backend) avec des requêtes AJAX (par exemple [axios](https://github.com/axios/axios)) pour avoir des données à afficher
+
+En [image ça donne ça](https://bezkoder.com/wp-content/uploads/2020/03/django-vue-js-tutorial-rest-framework-crud-architecture.png).
+
+#### My Maps
+Malgré l'absence d'API, il vaut mieux chercher à utiliser My Maps au maximum comme la mandante utilise et connait déjà cet outil.
+
+Il est possible d'exporter la carte au format kml/kmz, c'est un moyen de peupler la DB sans devoir faire le travail à double (ajouter les frigos à la fois sur My Maps _et_ sur l'application). Toutefois il faudrait que l'import du nouveau fichier .kml soit fait à chaque changement de la carte. Trois possibilités:
+1. La mandante se souviens d'importer le .kml après chaque changement de la carte My Maps, puis l'exporte dans l'application manuellement (voir avec elle pour lui faire faire la manip et voir si elle serait prête à faire ça à chaque fois)
+2. Trouver un moyen de récupérer le fichier kml à jour automatiquement (flux RSS lors d'un changement ? URL fixe pour download le kml  via tâche cron/lors de changement ?)
+3. Trouver un autre service de carte ([uMap](https://umap.openstreetmap.fr/en/), [MapHub](https://maphub.net/)...) avec une API fournie pour nos besoins
+
+Il serait également souhaitable de pouvoir cliquer sur les frigos sur la carte et d'être redirigé vers la page avec le contenu. Peut-être il y a moyen d'intercepter le clic en JS et d'afficher la page du contenu du frigo ? Une autre option est de mettre un lien vers la page de l'application dans la description du frigo My Maps (dans ce cas, faire gaffe lors de mise à jour des tables de ne pas casser tout les liens...).
+
+#### Administratif
+Proposer à la mandante une séance que lorsque il y a suffisamment de nouvelles choses à montrer pour les retours. Selon le planning, une fois toute les 2-3 semaines devrait être une bonne option.
+
+### My Maps
+L'option 2 ci-dessus (_Trouver un moyen de récupérer le fichier kml à jour automatiquement (flux RSS lors d'un changement ? URL fixe pour download le kml  via tâche cron/lors de changement ?_) me semble être possible avec une tâche cron. My Maps propose un "fichier KML de lien réseau" qui permet de retrouver le KML de la carte My Maps à jour via ce lien réseau.
+
+**A faire:**
 
 
 ## Lundi 01.03.21
