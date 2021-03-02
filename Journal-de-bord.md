@@ -1,5 +1,19 @@
 # Journal de bord - FreeGo WebApp (n° 220) - Kevin Laipe
 
+## Mardi 02.03.21
+
+### Google My Maps API
+Apparemment [y en a pas](https://issuetracker.google.com/issues/35820262).
+
+Il est suggéré [ici](https://support.google.com/maps/thread/22025555?hl=en) d'importer la My Maps en KML. Ça serait une idée pour automatiser au moins partiellement le peuplement/mise à jour de la DB de l'application. Si toutefois on reste sur la My Maps embeded dans le site, on ne pourra pas rediriger vers la page du frigo quand l'utilisateur clique dessus sur la carte.
+
+Je vois deux solutions:
+1. Avoir un lien vers l'url du frigo dans la description du lieu (i.e. du free go) dans My Maps
+2. Utiliser une autre carte que My Maps. Une qui permettrait de créer des lieux dessus, et de modifier le comportement lors d'un clic sur ces lieux 
+
+Je n'ai jamais travaillé avec des .kml/kmz, ce qui me fait dire qu'il faudra faire attention au temps que prendra cette tâche dans la plannification (2 jours selon planification originale).
+
+
 ## Lundi 01.03.21
 
 ### Gestion de projet
