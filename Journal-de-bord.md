@@ -53,6 +53,15 @@ Confirmer à la mandante que le cahier des charges et PV son validés puisqu'ell
 ### My Maps
 L'option 2 ci-dessus (_Trouver un moyen de récupérer le fichier kml à jour automatiquement (flux RSS lors d'un changement ? URL fixe pour download le kml  via tâche cron/lors de changement ?_) me semble être possible avec une tâche cron. My Maps propose un "fichier KML de lien réseau" qui permet de retrouver le KML de la carte My Maps à jour via ce lien réseau.
 
+### Planning
+J'ai changé le [planning](https://www.casimages.com/i/210302025041959781.png.html) selon la discussion avec le superviseur.
+- Ajout de milestones avec 1 jour de battement derrière
+    1. MVP le 16 mars: communication des app frontend et backend fonctionnelles, affichage de la carte et affichage avec les contenus
+    2. Fin des objectifs principaux le 1er avril
+    3. Fin de l'implémentation des fonctionnalités le 20 avril. Le reste est la correction des bugs déjà existants, les nouveaux, le déploiement et la rédaction du rapport
+    4. Rendu du projet le 7 mai
+- J'ai raccourcis le temps pour la préparation de la soutenance, ce qui a permis de faire de la place pour les jours tampons après les milestones
+
 **A faire:**
 
 
