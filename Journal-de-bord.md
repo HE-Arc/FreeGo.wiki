@@ -5,9 +5,8 @@
 ### Séance avec la mandante
 Le procès-verbal se trouve [ici](PV-03.03.21).
 
-## Notes supplémentaires pour la présentation du mockup
-
-### Scénarios d'utilisation
+### Notes supplémentaires pour la présentation du mockup
+#### Scénarios d'utilisation
 Il y a trois scénarios d'utilisation:
 1. Utilisateur non-connecté
 2. Utilisateur connecté
@@ -19,14 +18,18 @@ L'utilisateur connecté a en plus la possibilité de mettre des frigos en favori
 
 Le gestionnaire est la personne en charge d'un frigo. Il peut modifier les photos du contenu de son frigo, la liste des menus et informations allergéniques et le panneau d'affichage.
 
-### Séparation entre horaire "normaux" et "spéciaux"
+#### Séparation entre horaire "normaux" et "spéciaux"
 La page "Détails frigo" du mockup a deux boîtes de texte sous le titre. La première est la description issue de google My Maps, modifiable uniquement par le comité de l'association. Elle renseigne notamment les horaires "normaux" du frigo. La seconde est le panneaux d'affichage modifiable par le gestionnaire du frigo. Elle permet au gestionnaire de notifier les utilisateurs ayant mis ce frigo en favoris d'un changement d'horaire exceptionnel.
 
-### Procédure d'ajout de frigo
+#### Procédure d'ajout de frigo
 Une personne souhaitant devenir gestionnaire d'un frigo s'annonce auprès de l'association et crée un compte sur l'application. Après validation par le comité et ajout du frigo dans la carte My Maps, l'administrateur de l'application augmente les droits de cette personne pour lui attribuer le rôle de gestionnaire du nouveau frigo (via le panneau admin de l'application Django).
 
-### Mise à jour de la base de données avec les infos de la carte My Maps
+#### Mise à jour de la base de données avec les infos de la carte My Maps
 My Maps propose un "KML de lien réseau" qui permet d'avoir la carte à jour sans changement dans le code de l'application. Il doit être possible de récupèrer automatiquement les infos de la carte My Maps avec une tâche cron (toutes les nuits par exemple) pour maintenir la cohérence des données de la base de données et de My Maps. Si besoin est, il devrait également être possible d'ajouter un bouton sur le panneau admin de l'application Django pour effectuer cette tâche immédiatement.
+
+### Divers
+Le cahier des charges et le planning ont été validés par le superviseur. Je les ai déposés sur le disque de l'école.
+
 
 ## Mardi 02.03.21
 
