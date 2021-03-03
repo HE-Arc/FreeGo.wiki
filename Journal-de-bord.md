@@ -30,6 +30,10 @@ My Maps propose un "KML de lien réseau" qui permet d'avoir la carte à jour san
 ### Divers
 Le cahier des charges et le planning ont été validés par le superviseur. Je les ai déposés sur le disque de l'école.
 
+**A faire:**
+- [ ] Faire fonctionner l'application séparée front/back avec des données fictives dans un premier temps
+- [ ] Tester le KML de lien réseau My Maps
+
 
 ## Mardi 02.03.21
 
