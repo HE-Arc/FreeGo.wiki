@@ -60,7 +60,7 @@ J'ai changé le [planning](https://www.casimages.com/i/210302025041959781.png.ht
     2. Fin des objectifs principaux le 1er avril
     3. Fin de l'implémentation des fonctionnalités le 20 avril. Le reste est la correction des bugs déjà existants, les nouveaux, le déploiement et la rédaction du rapport
     4. Rendu du projet le 7 mai
-- J'ai raccourcis le temps pour la préparation de la soutenance, ce qui a permis de faire de la place pour les jours tampons après les milestones
+- J'ai raccourci le temps pour la préparation de la soutenance, ce qui a permis de faire de la place pour les jours tampons après les milestones
 
 ### Mockup
 J'ai fait un mockup version mobile plus complet que le précédant. Notamment l'ajout des notifications (mise à jour du contenu du frigo et horaires spéciaux par les gestionnaires) et des informations allergéniques.
