@@ -101,8 +101,8 @@ Faire ce mockup a encore fait surgir la question des horaires et des notificatio
 Lorsqu'on se connecte, on a un compte "standard": le seul + est de pouvoir "favoriser" un frigo et ainsi être notifié du changement de contenu et du changement du "panneau d'affichage". L'administrateur du site peut promouvoir un utilisateur "standard" en "gestionnaire" d'un frigo: le gestionnaire peut modifier le contenu du frigo ainsi que son panneau d'affichage. L'administrateur fait cette manipulation sur l'interface admin de Django.
 
 **A faire:**
-- [ ] Séance pour discuter du mockup avec la mandante et confirmer la validation du cahier des charges
-- [ ] Recommencer le projet de zéro en commençant par les deux app frontend/backend
+- [x] Séance pour discuter du mockup avec la mandante et confirmer la validation du cahier des charges
+- [x] Recommencer le projet de zéro en commençant par les deux app frontend/backend
 
 ## Lundi 01.03.21
 
