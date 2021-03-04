@@ -1,5 +1,24 @@
 # Journal de bord - FreeGo WebApp (n° 220) - Kevin Laipe
 
+## Jeudi 04.03.21
+
+### Séparation frontend/backend
+J'ai suivi ce [tutorial](https://www.youtube.com/watch?v=KFO8atMJ4Eg) pour créer une app frontend et une app backend.
+
+- Le backend a pour le moment seulement un modèle Fridge simple avec son FridgeSerializer et une FridgeView qui hérite de RetrieveAPIView de Django REST Framework. J'ai confirmé que l'API fonctionne en testant avec Postman dans un premier temps, puis avec axios pour afficher ces données dans le frontend
+- Le frontend a une home page basique, un début de page affichant les frigos (pour l'affichage des frigos favoris) et 3 components:
+    1. Head: 'bannière avec le nom de l'application et l'icône des notifications
+    2. Map: la My Maps de base
+    3. Navbar: avec 3 boutons (Home, Favoris, Options)
+
+Les components ont un props booléen pour afficher des choses différentes selon si l'utilisateur est connecté ou non.
+
+**A faire:**
+- [ ] Création de compte pour faire marcher les components en situation "réelle". Peut-être la [partie 2 de la vidéo](https://www.youtube.com/watch?v=iuZViCeW0JM) sera utile ?
+- [ ] Faire les autres vues selon mockup
+- [ ] Tester le KML de lien réseau My Maps
+
+
 ## Mercredi 03.03.21
 
 ### Séance avec la mandante
@@ -31,7 +50,7 @@ My Maps propose un "KML de lien réseau" qui permet d'avoir la carte à jour san
 Le cahier des charges et le planning ont été validés par le superviseur. Je les ai déposés sur le disque de l'école.
 
 **A faire:**
-- [ ] Faire fonctionner l'application séparée front/back avec des données fictives dans un premier temps
+- [x] Faire fonctionner l'application séparée front/back avec des données fictives dans un premier temps
 - [ ] Tester le KML de lien réseau My Maps
 
 
