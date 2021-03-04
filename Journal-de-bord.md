@@ -7,7 +7,7 @@ J'ai suivi ce [tutorial](https://www.youtube.com/watch?v=KFO8atMJ4Eg) pour crée
 
 - Le backend a pour le moment seulement un modèle Fridge simple avec son FridgeSerializer et une FridgeView qui hérite de RetrieveAPIView de Django REST Framework. J'ai confirmé que l'API fonctionne en testant avec Postman dans un premier temps, puis avec axios pour afficher ces données dans le frontend
 - Le frontend a une home page basique, un début de page affichant les frigos (pour l'affichage des frigos favoris) et 3 components:
-    1. Head: 'bannière avec le nom de l'application et l'icône des notifications
+    1. Head: "bannière" avec le nom de l'application et un bouton pour les notifications
     2. Map: la My Maps de base
     3. Navbar: avec 3 boutons (Home, Favoris, Options)
 
